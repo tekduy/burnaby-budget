@@ -1,0 +1,38 @@
+{
+  "expo": {
+    "name": "Burnaby Budget",
+    "slug": "pocket-budget",
+    "scheme": "pocketbudget",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon-sylveon-piggy-flat.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "package": "com.personal.pocketbudget",
+      "versionCode": 5,
+      "adaptiveIcon": {
+        "backgroundColor": "#FFF7E6",
+        "foregroundImage": "./assets/android-icon-foreground.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "favicon": "./assets/icon-sylveon-piggy-flat.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite",
+      "expo-localization"
+    ],
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "4265e471-d99d-47a0-9b72-79c31fa00de7"
+      }
+    }
+  }
+}
